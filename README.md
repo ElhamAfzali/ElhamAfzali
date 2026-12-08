@@ -24,11 +24,19 @@
 
 ---
 
-I’m Elham Afzali, PhD in Statistics and Data Science at the University of Manitoba. I specialize in Bayesian inference, kernel methods, and high-dimensional data analysis, with research applications in medical imaging and genomics. I’m passionate about bridging theoretical rigor with real-world impact.
+I’m Elham Afzali, a statistical scientist and Postdoctoral Fellow in the HERO Group at the Ottawa Hospital Research Institute. My work brings together statistical methodology, causal inference, survival analysis, health economic modelling, and clinical and administrative health data.
+
+I earned my PhD in Statistics at the University of Manitoba, where I studied Bayesian inference and developed kernel-based methods for goodness-of-fit testing.
 
 - 👩‍💻 I explore and share content on Bayesian inference, machine learning, statistical theory, and mathematical foundations.  
 - 💻 My technical toolbox includes Python, R, and various scientific computing libraries.  
-- 📫 Reach me at: [Afzalie@myumanitoba.ca](mailto:Afzalie@myumanitoba.ca)
+- 📫 Reach me at: [Elie.Afzali@gmail.com](mailto:Elie.Afzali@gmail.com)
+
+### Selected resources
+
+- [Health research tutorials](https://github.com/ElhamAfzali/health-research-tutorials) — practical tutorials with examples in R and Python.
+- [Statistics Zero to Hero](https://github.com/ElhamAfzali/statistics_zero_to_hero) — an interactive statistics learning resource.
+- [Personal website](https://elhamafzali.github.io/) — research, experience, publications, and teaching.
 
 
 <!--You are welcome to use the [discussions](https://github.com/YOUR_USERNAME/YOUR_REPO/discussions) tab to ask questions, give feedback, or report issues.
